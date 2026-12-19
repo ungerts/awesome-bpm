@@ -85,6 +85,7 @@ Add links through pull requests or create an issue to start a discussion.
 - [Microsoft Power Automate](https://powerautomate.microsoft.com/) - Cloud-based workflow automation service.
 - [Zapier](https://zapier.com/) - Workflow automation for connecting web applications.
 - [n8n](https://n8n.io/) - Open-source workflow automation tool for technical users.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Cloud-managed 24/7 AI workflow operators for lead response, qualification, booking, CRM sync, and operational QA with human approval gates.
 
 ## Comparisons
 - [BPMN Tool Matrix](https://bpmnmatrix.github.io/) - Github-hosted comparison of popular BPMN 2.0 tooling.
