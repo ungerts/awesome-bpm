@@ -83,6 +83,7 @@ Add links through pull requests or create an issue to start a discussion.
 
 ## Cloud Platforms
 - [Microsoft Power Automate](https://powerautomate.microsoft.com/) - Cloud-based workflow automation service.
+- [WareRushAI](https://warerushai.com/) - Cloud-based order-to-cash, multi-warehouse pick/pack/ship, and cross-border fulfillment process automation platform.
 - [Zapier](https://zapier.com/) - Workflow automation for connecting web applications.
 - [n8n](https://n8n.io/) - Open-source workflow automation tool for technical users.
 
